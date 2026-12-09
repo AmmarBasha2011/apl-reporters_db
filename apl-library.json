@@ -1,20 +1,20 @@
 {
-  "name": "reporters_db",
-  "package": "reporters-db",
-  "version": "1.0.0",
-  "title": "مكتبة reporters_db — مكتبة reporters_db للغة APL للغة APL",
-  "description": "مكتبة reporters_db للغة APL. كلمات عربية للغة APL تلف حزمة reporters_db.",
-  "entry": "reporters_db_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "reporters-db"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "reporters_db"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-reporters_db"
+ "name": "reporters_db",
+ "package": "reporters-db",
+ "version": "1.0.0",
+ "title": "مكتبة reporters_db للغة APL",
+ "description": "مكتبة reporters_db للغة APL. كلمات عربية للغة APL تلف حزمة reporters_db.",
+ "entry": "reporters_db_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "reporters-db"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "reporters_db"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-reporters_db"
 }
